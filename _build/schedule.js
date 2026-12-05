@@ -5,5 +5,5 @@
       ko:{ title:'2026 광주건축도시포럼 FUTURE 2046 포럼 「AI와 도시공간의 혁신」', place:'전남대학교 코스모스홀', note:'차승현 센터장이 토론자로 참여했습니다.', link:'news/2026-11-20-gwangju-forum.jpg', linkText:'포스터 보기' },
       en:{ title:'2026 Gwangju Architecture and Urban Forum, FUTURE 2046 forum “AI and Innovation in Urban Space”', place:'Cosmos Hall, Chonnam National University', note:'FACT director Seung Hyun Cha joined the panel.', link:'news/2026-11-20-gwangju-forum.jpg', linkText:'View poster' } },
     { date:'2026-11-30', time:'14:00', cat:'lecture',
-      ko:{ title:'G아티언스 2026 KAIST CTSCAPE 마스터스 토크', place:'KAIST 학술문화관 정근모 컨퍼런스홀', note:'차승현 센터장이 「도시에 새로운 손님이 온다」를 주제로 발표하고 연사 대담에 참여합니다.' },
-      en:{ title:'KAIST CTSCAPE 2026 Masters\' Talk', place:'Chung Kun-Mo Conference Hall, Academic Cultural Complex, KAIST', note:'FACT director Seung Hyun Cha speaks on new guests arriving in the city and joins the speakers\' roundtable.' } }
+      ko:{ title:'G아티언스 2026 KAIST CTSCAPE 마스터스 토크', place:'KAIST 학술문화관 정근모 컨퍼런스홀', note:'차승현 센터장이 「도시에 새로운 손님이 온다」를 주제로 발표하고 연사 대담에 참여했습니다.' },
+      en:{ title:'KAIST CTSCAPE 2026 Masters\' Talk', place:'Chung Kun-Mo Conference Hall, Academic Cultural Complex, KAIST', note:'FACT director Seung Hyun Cha spoke on new guests arriving in the city and joined the speakers\' roundtable.' } }
